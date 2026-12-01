@@ -6,6 +6,11 @@
       "name": "KEBBEH BIL LABAN",
       "price": "22.-",
       "description": "Boulettes de viande farcies à la viande hachée avec sauce aux yogurt et riz aux vermicelles"
+    },
+    "mardi": {
+      "dateLabel": "Mardi 1er Décembre",
+      "name": "KABSA POULET 22.-\n\nOU\n\nKABSA VIANDE D'AGNEAU 24.-",
+      "description": "Riz au poulet ou à l'agneau avec cacahuètes, raisins secs et amandes, servi avec sauce au yogurt avec concombre et salade"
     }
   }
 }
