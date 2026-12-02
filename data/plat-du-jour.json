@@ -11,6 +11,11 @@
       "dateLabel": "Mardi 1er Décembre",
       "name": "KABSA POULET 22.-\n\nOU\n\nKABSA VIANDE D'AGNEAU 24.-",
       "description": "Riz au poulet ou à l'agneau avec cacahuètes, raisins secs et amandes, servi avec sauce au yogurt avec concombre et salade"
+    },
+    "mercredi": {
+      "dateLabel": "Mercredi 2 Décembre",
+      "name": "BAMIA BIL LAHM",
+      "description": "Ragoût avec gombos, viande d'agneau\nsauce tomates & riz"
     }
   }
 }
