@@ -22,6 +22,11 @@
       "name": "SOUPE DE LENTILLES & FOUL MOUDAMMAS",
       "price": "19.-",
       "description": "Fèves mijotées avec ail, citron, huile d'olive & salade"
+    },
+    "vendredi": {
+      "dateLabel": "Vendredi 4 Décembre",
+      "name": "BAR FRIT",
+      "description": "accompagné de frites & de salade"
     }
   }
 }
