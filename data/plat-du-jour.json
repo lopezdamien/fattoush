@@ -1,32 +1,10 @@
 {
-  "weekStarting": "2026-11-30",
+  "weekStarting": "2026-12-07",
   "menu": {
-    "lundi": {
-      "dateLabel": "Lundi 30 Novembre",
-      "name": "KEBBEH BIL LABAN",
-      "price": "22.-",
-      "description": "Boulettes de viande farcies à la viande hachée avec sauce aux yogurt et riz aux vermicelles"
-    },
     "mardi": {
-      "dateLabel": "Mardi 1er Décembre",
-      "name": "KABSA POULET 22.-\n\nOU\n\nKABSA VIANDE D'AGNEAU 24.-",
-      "description": "Riz au poulet ou à l'agneau avec cacahuètes, raisins secs et amandes, servi avec sauce au yogurt avec concombre et salade"
-    },
-    "mercredi": {
-      "dateLabel": "Mercredi 2 Décembre",
-      "name": "BAMIA BIL LAHM",
-      "description": "Ragoût avec gombos, viande d'agneau\nsauce tomates & riz"
-    },
-    "jeudi": {
-      "dateLabel": "Jeudi 3 Décembre",
-      "name": "SOUPE DE LENTILLES & FOUL MOUDAMMAS",
-      "price": "19.-",
-      "description": "Fèves mijotées avec ail, citron, huile d'olive & salade"
-    },
-    "vendredi": {
-      "dateLabel": "Vendredi 4 Décembre",
-      "name": "BAR FRIT",
-      "description": "accompagné de frites & de salade"
+      "dateLabel": "Mardi 8 Décembre",
+      "name": "MLOUKHIYÉ",
+      "description": "Feuilles de corètes, poulet effiloché mijoté avec sauce coriandre, ail, citron\n& riz aux vermicelles"
     }
   }
 }
