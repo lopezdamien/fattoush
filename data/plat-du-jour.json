@@ -5,6 +5,12 @@
       "dateLabel": "Mardi 8 Décembre",
       "name": "MLOUKHIYÉ",
       "description": "Feuilles de corètes, poulet effiloché mijoté avec sauce coriandre, ail, citron\n& riz aux vermicelles"
+    },
+    "mercredi": {
+      "dateLabel": "Mercredi 9 Décembre",
+      "name": "KEBBEH BIL LABAN",
+      "price": "22.-",
+      "description": "Kebbeh en sauce chaude au yaourt avec riz aux vermicelles"
     }
   }
 }
