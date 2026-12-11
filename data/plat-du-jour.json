@@ -11,6 +11,11 @@
       "name": "KEBBEH BIL LABAN",
       "price": "22.-",
       "description": "Kebbeh en sauce chaude au yaourt avec riz aux vermicelles"
+    },
+    "vendredi": {
+      "dateLabel": "Vendredi 11 Décembre",
+      "name": "FILET DE BAR",
+      "description": "avec frites, houmous et salade"
     }
   }
 }
