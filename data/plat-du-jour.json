@@ -1,21 +1,11 @@
 {
-  "weekStarting": "2026-12-07",
+  "weekStarting": "2026-12-14",
   "menu": {
-    "mardi": {
-      "dateLabel": "Mardi 8 Décembre",
-      "name": "MLOUKHIYÉ",
-      "description": "Feuilles de corètes, poulet effiloché mijoté avec sauce coriandre, ail, citron\n& riz aux vermicelles"
-    },
-    "mercredi": {
-      "dateLabel": "Mercredi 9 Décembre",
-      "name": "KEBBEH BIL LABAN",
-      "price": "22.-",
-      "description": "Kebbeh en sauce chaude au yaourt avec riz aux vermicelles"
-    },
-    "vendredi": {
-      "dateLabel": "Vendredi 11 Décembre",
-      "name": "FILET DE BAR",
-      "description": "avec frites, houmous et salade"
+    "lundi": {
+      "dateLabel": "Lundi 14 Décembre",
+      "name": "CHEIKH EL MEHCHI",
+      "price": "24.-",
+      "description": "Aubergines farcies à la viande hachée avec pignon et riz aux vermicelles"
     }
   }
 }
